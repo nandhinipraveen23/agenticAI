@@ -1,0 +1,358 @@
+
+1. Introduction to Python
+Python is a high-level, interpreted, general-purpose programming language. It is simple to learn, easy to read, and widely used in software development, automation, data science, Artificial Intelligence and Machine Learning.
+
+
+Who developed Python?	Guido van Rossum
+When was Python created?	1989
+First released	February 1991
+Latest major version	Python 3
+Python is	High-level language
+Programming paradigm	Object-oriented, procedural and functional
+File extension	.py
+
+
+
+Why is Python popular?
+1. Simple and easy-to-understand syntax.
+2. Open-source and free.
+3. Platform independent.
+4. Dynamically typed.
+5. Supports object-oriented programming.
+6. Large collection of built-in libraries.
+7. Supports database connectivity.
+8. Used in AI, ML and Data Science.
+9. Supports web development.
+10. Large developer community.
+
+
+
+Identifiers in Python
+1. What is an Identifier?
+An identifier is a name given to a variable, function, class, object, or other user-defined entity in Python.
+
+ 
+
+
+
+Rule 1: An identifier can contain alphabets (A–Z, a–z).
+Rule 2: An identifier can contain digits (0–9), but cannot start with a digit.
+
+Rule 3: Underscore (_) is allowed.
+Rule 4: Special characters are not allowed.
+
+Rule 5: Spaces are not allowed.
+
+
+List of all Python keywords
+Python 3.13 has 35 reserved keywords.
+S.No	Keyword	Purpose
+1	False	Boolean false value
+2	None	Represents no value
+3	True	Boolean true value
+4	and	Logical AND
+5	or	Logical OR
+6	not	Logical NOT
+7	as	Creates an alias
+8	assert	Tests a condition
+9	async	Defines asynchronous code
+10	await	Waits for an asynchronous operation
+11	break	Terminates a loop
+12	class	Defines a class
+13	continue	Skips current iteration
+14	def	Defines a function
+15	del	Deletes a reference
+16	elif	Else-if condition
+17	else	Alternative execution
+18	except	Handles exceptions
+19	finally	Executes cleanup code
+20	for	For loop
+21	from	Imports specific members
+22	global	Refers to global variable
+23	if	Conditional statement
+24	import	Imports modules
+25	in	Membership operator
+26	is	Identity comparison
+27	lambda	Anonymous function
+28	nonlocal	Refers to enclosing scope
+29	pass	Empty placeholder statement
+30	raise	Raises an exception
+31	return	Returns a function result
+32	try	Exception handling block
+33	while	While loop
+34	with	Context management
+35	yield	Produces a generator value
+=========================
+Multiple variable assignments
+a, b, c = 10, 20, 30
+
+print(a)
+print(b)
+print(c)
+
+Assign the same value to multiple variables:
+
+x = y = z = 100
+
+print(x, y, z)
+========
+
+1. Numeric
+int, float, complex
+
+2. Boolean
+bool
+
+3. Sequence
+str, list, tuple, range
+
+4. Mapping
+dict
+
+5. Set
+set, frozenset
+
+6. Binary
+bytes, bytearray, memoryview
+
+7. None
+NoneType
+
+============
+Complex – complex
+Stores real and imaginary parts.
+a = 10 + 5j
+b = 4 + 3j
+
+print(a)
+print(type(a))
+print(a.real)
+print(a.imag)
+
+print(a + b)
+=======================
+
+String – str
+A string stores a collection of characters.
+
+Strings are immutable, meaning we cannot modify the original string directly. String methods return a new string instead.
+
+
+name = "Python Programming"
+
+print(name)
+print(type(name))
+print(len(name))
+print(name.upper())
+print(name.lower())
+
+================
+
+Case Conversion Methods
+These methods convert strings into uppercase, lowercase, and other formats.
+Method	Purpose
+upper()	Converts to uppercase
+lower()	Converts to lowercase
+capitalize()	First character uppercase
+title()	First character of every word uppercase
+
+==========================
+
+
+s = "python programming python"
+
+print(s.find("python"))
+print(s.rfind("python"))
+print(s.index("programming"))
+print(s.rindex("python"))
+print(s.count("python"))
+==================
+
+Difference between find() and index():
+
+s = "python"
+
+print(s.find("java"))   # -1
+print(s.index("java"))  # ValueError
+===============
+
+a = "Python"
+
+print(a.isalpha())
+print(a.isdigit())
+print(a.isalnum())
+print(a.islower())
+print(a.isupper())
+print(a.istitle())
+print(a.isspace())
+print(a.isascii())
+print(a.isidentifier())
+print(a.isprintable())
+============================
+strip()	Removes spaces from both ends
+
+s = "   Hello Python   "
+
+print(s.strip())
+print(s.lstrip())
+print(s.rstrip())
+=======================================
+Replace Methods
+replace() replaces one string with another.
+
+Syntax:
+string.replace(old, new, count)
+
+s = "I love Java"
+
+print(s.replace("Java", "Python"))
+
+===========
+
+Replace only the first occurrence:
+
+s = "Java Java Java"
+
+print(s.replace("Java", "Python", 1))
+=============
+
+Split and Join Methods
+These are very important in real-time applications.
+Method	Purpose
+split()	Converts string into list
+rsplit()	Splits from right
+splitlines()	Splits based on lines
+join()	Joins list elements into string
+
+s = "Java Python React Angular"
+
+result = s.split()
+
+print(result)
+print(type(result))
+
+===============================
+
+
+
+join()
+
+languages = ["Java", "Python", "React"]
+
+result = "-".join(languages)
+
+print(result)
+=====================
+s = "PythonProgramming.py"
+
+print(s.startswith("Python"))
+print(s.endswith(".py"))
+
+print(s.removeprefix("Python"))
+print(s.removesuffix(".py"))
+==========================
+
+String Formatting Methods
+Method	Purpose
+format()	Inserts values into placeholders
+format_map()	Formats using a dictionary
+
+name = "Nandhini"
+age = 39
+
+print("My name is {} and age is {}".format(name, age))
+
+---------------
+
+data = {
+    "name": "Nandhini",
+    "course": "Python"
+}
+
+print("Name: {name}, Course: {course}".format_map(data))
+----------------------
+Example 1: Email validation (basic check)
+
+email = input("Enter email: ")
+
+email = email.strip().lower()
+
+if email.endswith("@gmail.com"):
+    print("Gmail address entered")
+else:
+    print("Not a Gmail address")
+
+==================
+
+Example 2: Employee name processing
+
+name = input("Enter employee name: ")
+
+name = name.strip().title()
+
+print("Employee Name:", name)
+
+=======================
+
+Count words in a sentence
+
+sentence = input("Enter sentence: ")
+
+words = sentence.split()
+
+print("Total words:", len(words))
+
+===============
+re.split() method from Python's re module.
+
+s = "Java,Python-React Angular:Node"
+
+---------------
+import re
+
+s = "Java,Python-React Angular:Node"
+
+result = re.split(r"[, \-:]", s)
+
+print(result)
+======================
+
+list
+
+
+Important characteristics of Lists
+Characteristic	Explanation
+Ordered	Maintains insertion order
+Mutable	We can modify elements
+Allows duplicates	Duplicate values are allowed
+Heterogeneous	Supports different data types
+Indexed	Supports positive and negative indexing
+Dynamic	Size can grow or shrink
+
+==============
+
+All Python List Methods
+Python provides 11 built-in list methods.
+11 List Methods
+No.	Method	Purpose
+1	append()	Adds one element at the end
+2	extend()	Adds multiple elements
+3	insert()	Adds element at a particular index
+4	remove()	Removes specified element
+5	pop()	Removes and returns an element
+6	clear()	Removes all elements
+7	index()	Returns element index
+8	count()	Counts occurrences
+9	sort()	Sorts elements
+10	reverse()	Reverses list
+11	copy()	Creates a shallow copy
+
+
+
+name = "PYTHON"
+
+print(name[0])
+print(name[1])
+print(name[-1])
+print(name[0:3])
+
