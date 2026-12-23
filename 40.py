@@ -14,3 +14,5 @@ print(tot_val)
 employee.pop("empname") # remove the specific data
 
 print(employee)
+
+
